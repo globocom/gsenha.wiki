@@ -1,5 +1,4 @@
-Healthcheck
------------
+### Healthcheck
 
 There is a healthcheck in the UI, it tests the API's healthcheck.
 

@@ -38,4 +38,4 @@ GSenha is a password manager, but not an usual one. Its architecture was designe
 
 ## UI Documentation
 
-* [GET /healthcheck](ui/routes-get-healthcheck): Healthcheck
+* [GET /healthcheck](ui/routes-healthcheck): Healthcheck
