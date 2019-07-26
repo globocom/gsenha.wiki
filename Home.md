@@ -7,9 +7,11 @@ GSenha is a password manager, but not an usual one. Its architecture was designe
 ## General Documentation
 
 * [Architeture](architeture)
-* [How to deploy](deploy)
+* [How to deploy API](api-deploy)
+* [How to deploy UI](ui-deploy)
 * [Understand gsenha logs](logs)
 * [Generating keys](user-keys)
+* [User guide](user-guide)
 
 ## API Documentation
 
@@ -33,3 +35,7 @@ GSenha is a password manager, but not an usual one. Its architecture was designe
 * [POST /update/password](api/routes-post-update-password): Update a password
 * [DELETE /delete/password/:idPassword](api/routes-delete-delete-password-idPassword): Delete a password
 * [POST /search/password](api/routes-post-search-password): Get a specific password
+
+## UI Documentation
+
+* [GET /healthcheck](ui/routes-get-healthcheck): Healthcheck

@@ -1,6 +1,6 @@
 # Architeture
 
-GSenha-API works as a REST API with JWT. There is a front-end (GSenha), but anyone can write a custom one or use it as a command line tool. 
+GSenha works as a REST API with JWT. There is a front-end (looks `/ui` folder), but anyone can write a custom one or use it as a command line tool. 
 
 There is one dependency, you must have a LDAP base. GSenha does not perform user management, it uses the information provided in the LDAP base. Authentication and authorization are all handled by the LDAP. A new user must add herself/himself into the system informing his/her LDAP's credentials and a RSA public key. Gsenha will perform a query on the LDAP server and, once authentication is granted, all user information will be retrieved, like given name, surname, email, groups and it will be stored in a database with the public key. After that, the user will perform a login using his/her LDAP's credentials. In all requests of the API it will be performed a query into LDAP to see if there is any inconsistency with the user and his/her groups. The GSenha-API's database group table will mirror LDAP's base. This is how authorization is handled. 
 
@@ -24,4 +24,4 @@ Architecture
 
 All communication must be over TLS. You should not use a self-signed certificate.
 
-![Gsenha architeture](https://github.com/globocom/gsenha-api/blob/master/gsenhaapi/docs/images/gsenhaapi.png)
+![Gsenha architeture](images/diagram_gsenha.png)
