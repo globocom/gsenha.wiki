@@ -129,10 +129,17 @@ Gsenha is not compatible with SQL_MODE `ONLY_FULL_GROUP_BY`. To disable this mod
 
 ## Running gsenha
 
+### API
+
 ```
-FLASK_ENV=development FLASK_APP=gsenhaapi:app flask run
+FLASK_ENV=development FLASK_APP=gsenhaapi:app flask run --port 5000
 ```
 
+### UI
+
+```
+FLASK_ENV=development FLASK_APP=main:app flask run --port 5001
+```
 
 ## References
 - https://stackoverflow.com/questions/50940302/installing-mysql-python-causes-command-clang-failed-with-exit-status-1-on-mac
