@@ -22,3 +22,21 @@ You should also set some environment variables:
 * SMTP_SERVER= your smtp server endpoint
 * EMAIL_SENDER= the email that will be set as the sender, something like "gsenha@example.com"
 * EMAIL_SENDER_NAME= the email sender name, something like "GSenha"
+
+An example of this variables (for docker development environment):
+
+```
+export MYSQL_DBNAME=gsenha
+export MYSQL_HOST=mysql.example.org
+export MYSQL_USERNAME=gsenha-user
+export MYSQL_PASSWORD=gsenha-pass
+export LDAP_URI=ldap://ldap.example.org
+export LDAP_USER="cn=gsenha,dc=example,dc=org"
+export LDAP_PASSWORD=gsenha-pass
+export BASE_GROUP_DN="ou=Groups,dc=example,dc=org"
+export BASE_USER_DN="ou=Users,dc=example,dc=org"
+export SECRET_KEY=04334DA9-440F-4658-9F05-403A39995439
+export SMTP_SERVER=smtp.example.org
+export EMAIL_SENDER=gsenha@example.org
+export EMAIL_SENDER_NAME=Gsenha
+```
