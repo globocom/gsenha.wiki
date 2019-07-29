@@ -1,0 +1,13 @@
+version: 1
+dn: cn=agent.smith,ou=Users,dc=example,dc=org
+changetype: add
+objectclass: inetorgperson
+sn: AS
+objectclass: posixaccount
+uid: agent.smith
+userPassword: HugoWeaving
+uidnumber: 200
+gidnumber: 200
+homedirectory: /home/agent.smith
+mail: agent.smith@example.org
+givenName: Smith

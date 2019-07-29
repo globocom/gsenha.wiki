@@ -1,0 +1,13 @@
+version: 1
+dn: cn=niobe,ou=Users,dc=example,dc=org
+changetype: add
+objectclass: inetorgperson
+sn: M
+objectclass: posixaccount
+uid: niobe
+userPassword: JadaPinkettSmith
+uidnumber: 203
+gidnumber: 203
+homedirectory: /home/niobe
+mail: niobe@example.org
+givenName: Niobe

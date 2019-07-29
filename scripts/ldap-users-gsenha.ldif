@@ -1,0 +1,11 @@
+version: 1
+dn: cn=gsenha,ou=Users,dc=example,dc=org
+changetype: add
+objectclass: inetorgperson
+sn: G
+objectclass: posixaccount
+uid: gsenha
+userPassword: gsenha-pass
+uidnumber: 300
+gidnumber: 300
+homedirectory: /home/gsenha

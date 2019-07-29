@@ -1,0 +1,9 @@
+dn: cn=logos,ou=Groups,dc=example,dc=org
+changetype: add
+cn: logos
+gidNumber: 1002
+objectClass: top
+objectClass: posixGroup
+memberUid: trinity
+memberUid: neo
+memberUid: niobe

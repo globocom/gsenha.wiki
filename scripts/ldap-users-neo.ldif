@@ -1,0 +1,13 @@
+version: 1
+dn: cn=neo,ou=Users,dc=example,dc=org
+changetype: add
+objectclass: inetorgperson
+sn: N
+objectclass: posixaccount
+uid: neo
+userPassword: KeanuReeves
+uidnumber: 204
+gidnumber: 204
+homedirectory: /home/neo
+mail: neo@example.org
+givenName: Neo

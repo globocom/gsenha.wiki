@@ -1,0 +1,13 @@
+version: 1
+dn: cn=morpheus,ou=Users,dc=example,dc=org
+changetype: add
+objectclass: inetorgperson
+sn: M
+objectclass: posixaccount
+uid: morpheus
+userPassword: LaurenceFishburne
+uidnumber: 201
+gidnumber: 201
+homedirectory: /home/morpheus
+mail: morpheus@example.org
+givenName: Morpheus

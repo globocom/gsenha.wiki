@@ -1,0 +1,10 @@
+dn: cn=zion,ou=Groups,dc=example,dc=org
+changetype: add
+cn: zion
+gidNumber: 1001
+objectClass: top
+objectClass: posixGroup
+memberUid: morpheus
+memberUid: trinity
+memberUid: neo
+memberUid: niobe

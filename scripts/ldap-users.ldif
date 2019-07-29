@@ -1,0 +1,5 @@
+dn: ou=Users,dc=example,dc=org
+objectclass: organizationalunit
+ou: users
+description: users organization
+

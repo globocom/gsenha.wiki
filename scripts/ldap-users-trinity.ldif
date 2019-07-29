@@ -1,0 +1,13 @@
+version: 1
+dn: cn=trinity,ou=Users,dc=example,dc=org
+changetype: add
+objectclass: inetorgperson
+sn: T
+objectclass: posixaccount
+uid: trinity
+userPassword: CarrieAnneMoss
+uidnumber: 202
+gidnumber: 202
+homedirectory: /home/trinity
+mail: trinity@example.org
+givenName: Trin
